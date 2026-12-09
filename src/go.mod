@@ -2,7 +2,7 @@ module jordyegnl/tplink-sg108e-led-api
 
 go 1.25.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require github.com/gin-gonic/gin v1.12.0
 
